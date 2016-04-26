@@ -1,0 +1,29 @@
+## ACB bank message classify
+
+### APIs
+Let's specific some needed params: **bank=acb**, **message=input_bank_message**, **amount=amount**
+
+```
+https://richanchor.com/bankMessageClassify/?f=json&message=TO%20THI%20DIEM%20W22648325&amount=1501100&currency=VND
+```
+
+We give possible categories for the message, for example:
+```
+{
+  "input": {
+    "message": "TO THI DIEM W22648325",
+    "amount": 1501100.0,
+    "currency": "VND"
+  },
+  "labels": [
+    "income",
+    "transfer"
+  ]
+}
+```
+
+(By default, amount will be zero. Some category which based on amount will not to be detected. In the example above if you don't use param amount, we don't detect it could be an income money)
+
+### TODO
+
+OAuth2 protocol should be built for this service.
