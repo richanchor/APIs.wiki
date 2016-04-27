@@ -33,6 +33,14 @@ https://richanchor.com/bankMessageClassify/?f=json&bank=vietinbank&message=16202
 
 (By default, amount will be zero. Some category which based on amount will not to be detected. In the example above if you don't use param amount, we don't detect it could be an income money)
 
+## Vietcombank
+
+Let's specific some needed params: **bank=vietcombank**, **message=input_bank_message**, **amount=amount**
+```
+https://richanchor.com/bankMessageClassify/?f=json&bank=vietcombank&message=IBVCB.VNMB.%20VNMB20160205120563.%20TOPUP.%20Smartlink%20Topup.%200933719969.%200451000241003&amount=5001100&currency=VND
+```
+
+(By default, amount will be zero. Some category which based on amount will not to be detected. In the example above if you don't use param amount, we don't detect it could be an income money)
 ## TODO & FUTURE WORK
 
 OAuth2 protocol should be built for these APIs.
