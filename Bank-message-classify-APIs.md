@@ -24,6 +24,14 @@ We give possible categories for the message, for example:
 
 (By default, amount will be zero. Some category which based on amount will not to be detected. In the example above if you don't use param amount, we don't detect it could be an income money)
 
-### TODO
+## Vietinbank
 
-OAuth2 protocol should be built for this service.
+Let's specific some needed params: **bank=vietinbank**, **message=input_bank_message**, **amount=amount**
+
+```
+https://richanchor.com/bankMessageClassify/?f=json&bank=vietinbank&message=1620210300706205-CHUYEN%20TIEN%20TU:TRUONG%20QUOC%20KHOI173-57%20THANH%20THAI-PHUONG%2014-QU-;995216030100828%20-%20TI&amount=-5001100&currency=VND
+```
+
+## TODO
+
+OAuth2 protocol should be built for these APIs.
