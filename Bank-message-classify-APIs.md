@@ -43,7 +43,9 @@ https://richanchor.com/bankMessageClassify/?f=json&bank=vietcombank&message=IBVC
 (By default, amount will be zero. Some category which based on amount will not to be detected. In the example above if you don't use param amount, we don't detect it could be an income money)
 
 
-## Batch process
+
+
+# Batch process
 
 ### Get categories of message array
 
