@@ -41,6 +41,62 @@ https://richanchor.com/bankMessageClassify/?f=json&bank=vietcombank&message=IBVC
 ```
 
 (By default, amount will be zero. Some category which based on amount will not to be detected. In the example above if you don't use param amount, we don't detect it could be an income money)
+
+
+## Batch process
+
+### Get categories of message array
+
+Use POST request to url: https://richanchor.com/messageClassify/
+
+Post request body as text json arrays, example:
+```
+{"requestId":"abc","messages":[{"bank":"vcb","message":"chuyen khoan","amount":1000000.0,"currency":"VND"},{"bank":"vietinbank","message":"mua quan ao","amount":1000000.0,"currency":"VND"},{"bank":"acb","message":"nop tien bao ke","amount":-1000000.0,"currency":"VND"}]}
+```
+
+Result
+```
+{
+  "size": 3,
+  "requestId": "abc",
+  "labels": [
+    [
+      "transfer",
+      "income"
+    ],
+    [
+      "shopping",
+      "income"
+    ],
+    [
+      "transfer"
+    ]
+  ]
+}
+```
+
+### Get list supported bank
+
+Set message array empty
+```
+{"requestId":"abc","messages":[]}
+```
+
+Result:
+```
+{
+  "size": 0,
+  "requestId": "abc",
+  "labels": [],
+  "banks": [
+    "acb",
+    "vietinbank",
+    "cvb"
+  ]
+}
+```
+
+
 ## TODO & FUTURE WORK
 
 OAuth2 protocol should be built for these APIs.
