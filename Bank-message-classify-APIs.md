@@ -3,7 +3,7 @@
 Let's specific some needed params: **bank=acb**, **message=input_bank_message**, **amount=amount**
 
 ```
-https://richanchor.com/bankMessageClassify/?f=json&message=TO%20THI%20DIEM%20W22648325&amount=1501100&currency=VND
+https://richanchor.com/messageClassify/?f=json&message=TO%20THI%20DIEM%20W22648325&amount=1501100&currency=VND
 ```
 
 We give possible categories for the message, for example:
@@ -28,7 +28,7 @@ We give possible categories for the message, for example:
 Let's specific some needed params: **bank=vietinbank**, **message=input_bank_message**, **amount=amount**
 
 ```
-https://richanchor.com/bankMessageClassify/?f=json&bank=vietinbank&message=1620210300706205-CHUYEN%20TIEN%20TU:TRUONG%20QUOC%20KHOI173-57%20THANH%20THAI-PHUONG%2014-QU-;995216030100828%20-%20TI&amount=-5001100&currency=VND
+https://richanchor.com/messageClassify/?f=json&bank=vietinbank&message=1620210300706205-CHUYEN%20TIEN%20TU:TRUONG%20QUOC%20KHOI173-57%20THANH%20THAI-PHUONG%2014-QU-;995216030100828%20-%20TI&amount=-5001100&currency=VND
 ```
 
 (By default, amount will be zero. Some category which based on amount will not to be detected. In the example above if you don't use param amount, we don't detect it could be an income money)
@@ -37,7 +37,7 @@ https://richanchor.com/bankMessageClassify/?f=json&bank=vietinbank&message=16202
 
 Let's specific some needed params: **bank=vietcombank**, **message=input_bank_message**, **amount=amount**
 ```
-https://richanchor.com/bankMessageClassify/?f=json&bank=vietcombank&message=IBVCB.VNMB.%20VNMB20160205120563.%20TOPUP.%20Smartlink%20Topup.%200933719969.%200451000241003&amount=5001100&currency=VND
+https://richanchor.com/messageClassify/?f=json&bank=vietcombank&message=IBVCB.VNMB.%20VNMB20160205120563.%20TOPUP.%20Smartlink%20Topup.%200933719969.%200451000241003&amount=5001100&currency=VND
 ```
 
 (By default, amount will be zero. Some category which based on amount will not to be detected. In the example above if you don't use param amount, we don't detect it could be an income money)
@@ -53,27 +53,20 @@ Use POST request to url: https://richanchor.com/messageClassify/
 
 Post request body as text json arrays, example:
 ```
-{"requestId":"abc","bank":"vcb","messages":[{"id":"0","message":"chuyen khoan","amount":1000000.0,"currency":"VND"},{"id":"1","message":"mua quan ao","amount":1000000.0,"currency":"VND"},{"id":"2","message":"khong co gi","amount":-1000000.0,"currency":"VND"}]}
+{"bank":"vcb","messages":[{"id":"0","message":"chuyen khoan","amount":1000000.0,"currency":"VND"},{"id":"1","message":"mua quan ao","amount":1000000.0,"currency":"VND"},{"id":"2","message":"khong co gi","amount":-1000000.0,"currency":"VND"}]}
 ```
 
 Result
 ```
 {
-  "requestId": "abc",
   "labels": [
     {
       "id": "0",
-      "labels": [
-        "transfer",
-        "income"
-      ]
+      "label": "transfer"
     },
     {
       "id": "1",
-      "labels": [
-        "shopping",
-        "income"
-      ]
+      "label": "shopping"
     }
   ]
 }
