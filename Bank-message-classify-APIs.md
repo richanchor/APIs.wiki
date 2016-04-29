@@ -53,26 +53,28 @@ Use POST request to url: https://richanchor.com/messageClassify/
 
 Post request body as text json arrays, example:
 ```
-{"requestId":"abc","bank":"vcb","messages":[{"message":"chuyen khoan","amount":1000000.0,"currency":"VND"},{"message":"mua quan ao","amount":1000000.0,"currency":"VND"},{"message":"nop tien bao ke","amount":-1000000.0,"currency":"VND"}]}
+{"requestId":"abc","bank":"vcb","messages":[{"id":"0","message":"chuyen khoan","amount":1000000.0,"currency":"VND"},{"id":"1","message":"mua quan ao","amount":1000000.0,"currency":"VND"},{"id":"2","message":"khong co gi","amount":-1000000.0,"currency":"VND"}]}
 ```
 
 Result
 ```
 {
-  "size": 3,
   "requestId": "abc",
   "labels": [
-    [
-      "transfer",
-      "income"
-    ],
-    [
-      "shopping",
-      "income"
-    ],
-    [
-      "transfer"
-    ]
+    {
+      "id": "0",
+      "labels": [
+        "transfer",
+        "income"
+      ]
+    },
+    {
+      "id": "1",
+      "labels": [
+        "shopping",
+        "income"
+      ]
+    }
   ]
 }
 ```
@@ -87,7 +89,6 @@ Set message array empty
 Result:
 ```
 {
-  "size": 0,
   "requestId": "abc",
   "labels": [],
   "banks": [
