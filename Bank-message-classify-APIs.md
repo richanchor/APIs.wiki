@@ -42,10 +42,23 @@ https://richanchor.com/messageClassify/?f=json&bank=vietcombank&message=IBVCB.VN
 
 (By default, amount will be zero. Some category which based on amount will not to be detected. In the example above if you don't use param amount, we don't detect it could be an income money)
 
+## Finsify
 
+This API is not bank message, it serves short message only, so we don't have to use **amount param**
 
+Let's specific some needed params: **bank=finsify**, **message=input_bank_message**
+```
+https://richanchor.com/messageClassify/?f=json&bank=finsify&message=s%E1%BB%AFa
+```
+
+NOTE: API above works with correct Vietnamese only (with correct tones). For notone message, let's use **bank=finsifyNotone**
+```
+https://richanchor.com/messageClassify/?f=json&bank=finsifyNotone&message=mua%20rau%20muong
+```
 
 # Batch process
+
+We support post method for batch request for all banks above
 
 ### Get categories of message array
 
@@ -92,6 +105,7 @@ Result:
 }
 ```
 
+#### For bank = finsify or finsifyNotone. We don't have to use amount and currency param in the request
 
 ## TODO & FUTURE WORK
 
