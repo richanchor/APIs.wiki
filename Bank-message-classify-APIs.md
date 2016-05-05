@@ -105,7 +105,9 @@ Result:
 }
 ```
 
-#### For bank = finsify or finsifyNotone. We don't have to use amount and currency param in the request
+### Batch request for finsify or finsifyNotone
+
+The same request format and don't have to use amount and currency param
 
 ## TODO & FUTURE WORK
 
