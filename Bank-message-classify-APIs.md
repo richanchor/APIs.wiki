@@ -48,7 +48,7 @@ Similar to request to banks above, now we support more banks:
 
 AGRIBANK, BIDV, DONGA, EXIMBANK, MBBANK, BANK_SACOMBANK, TECHCOMBANK, VIB, PAYPAL
 
-To see banks' name to assign to request's bank param, check [here]().
+To see banks' name to assign to request's bank param, check [here](https://github.com/richanchor/APIs/wiki/Bank-message-classify-APIs#get-list-supported-banks).
 
 ## Finsify
 
