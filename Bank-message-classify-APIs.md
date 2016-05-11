@@ -85,25 +85,90 @@ Result
 }
 ```
 
-### Get list supported bank
+### Get list supported banks
 
 Set message array empty
 ```
-{"requestId":"abc","messages":[]}
+{"messages":[]}
 ```
 
-Result:
+Result (any name of each bank's names would be accepted):
 ```
 {
-  "requestId": "abc",
   "labels": [],
   "banks": [
-    "acb",
-    "vietinbank",
-    "cvb"
+    [
+      "acb",
+      "asiacommercialbank",
+      "acb.com.vn"
+    ],
+    [
+      "vietinbank",
+      "ctg",
+      "vietinbank.vn"
+    ],
+    [
+      "vietcombank",
+      "vcb",
+      "vietcombank.com.vn"
+    ],
+    [
+      "finsify",
+      "moneylover"
+    ],
+    [
+      "finsifyNotone",
+      "finsifynotone",
+      "moneyloverNotone",
+      "moneylovernotone"
+    ],
+    [
+      "agribank",
+      "agri",
+      "agribank.com.vn"
+    ],
+    [
+      "bidv",
+      "bidv.com.vn",
+      "bankforinvestmentanddevelopmentofvietnam"
+    ],
+    [
+      "dongabank",
+      "donga",
+      "dongabank.com.vn"
+    ],
+    [
+      "eximbank",
+      "exim",
+      "eximbank.com.vn"
+    ],
+    [
+      "mbbank",
+      "mb",
+      "mbbank.com.vn"
+    ],
+    [
+      "sacombank",
+      "sacom",
+      "scb",
+      "sacombank.com.vn"
+    ],
+    [
+      "techcombank",
+      "techcom",
+      "techcombank.com.vn"
+    ],
+    [
+      "vib",
+      "vietnaminternationalbank",
+      "vib.com.vn"
+    ],
+    [
+      "paypal",
+      "pp"
+    ]
   ]
-}
-```
+}```
 
 ### Batch request for finsify or finsifyNotone
 
