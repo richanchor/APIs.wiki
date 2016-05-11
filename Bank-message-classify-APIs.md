@@ -42,6 +42,14 @@ https://richanchor.com/messageClassify/?f=json&bank=vietcombank&message=IBVCB.VN
 
 (By default, amount will be zero. Some category which based on amount will not to be detected. In the example above if you don't use param amount, we don't detect it could be an income money)
 
+## Other banks
+
+Similar to request to banks above, now we support more banks:
+
+AGRIBANK, BIDV, DONGA, EXIMBANK, MBBANK, BANK_SACOMBANK, TECHCOMBANK, VIB, PAYPAL
+
+To see banks' name to assign to request's bank param, check [here]().
+
 ## Finsify
 
 This API is not bank message, it serves short message only, so we don't have to use **amount param**
@@ -168,7 +176,8 @@ Result (any name of each bank's names would be accepted):
       "pp"
     ]
   ]
-}```
+}
+```
 
 ### Batch request for finsify or finsifyNotone
 
