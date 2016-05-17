@@ -183,6 +183,10 @@ Result (any name of each bank's names would be accepted):
 
 The same request format and don't have to use amount and currency param
 
+### Check service statistic
+```
+https://richanchor.com/messageClassify/?f=statistic
+```
 ## TODO & FUTURE WORK
 
 OAuth2 protocol should be built for these APIs.
