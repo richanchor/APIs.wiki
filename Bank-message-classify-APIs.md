@@ -1,3 +1,28 @@
+## List supported banks
+
+Return list of bank name with supported names, every names will be support in request of each bank.
+
+```
+https://richanchor.com/messageClassify/?f=listbank&callback=func
+```
+
+Example:
+```
+func([
+  [
+    "acb",
+    "asiacommercialbank",
+    "acb.com.vn"
+  ],
+  [
+    "vietcombank",
+    "vcb",
+    "vietcombank.com.vn"
+  ],
+  ...
+])
+```
+
 ## ACB bank message classify
 
 Let's specific some needed params: **bank=acb**, **message=input_bank_message**, **amount=amount**
